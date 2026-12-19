@@ -1,16 +1,22 @@
-## Hi there 👋
+# Guruh Firman Kurniawan
 
-<!--
-**ghoer/ghoer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Enterprise Technology | ERP Architecture | Finance-to-Systems**
 
-Here are some ideas to get you started:
+Technology and finance operations leader with 25 years across the Telkom Group (1999–2024), including three Vice President appointments in treasury, management accounting, and corporate information systems. Every role since 2017 has reported directly to the Finance Director. Now Senior Executive Business Advisor, architecting a 26-module enterprise ERP platform (plus Wallet Management) on a unified workflow and approval engine.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Core ground: finance-to-systems translation, IT governance and SOX-aligned controls, multi-entity ERP operations, budgeting as a control system, and data/reporting architecture (PostgreSQL, SAP integration, Tableau).
+
+## Publications
+
+- *Enhancing ERP to Fit the Business Needs: A Customization Method Selection*, ACMIT Proceedings 2(1), 2015. DOI: [10.33555/acmit.v2i1.10](https://doi.org/10.33555/acmit.v2i1.10)
+- *A Proposed Framework for IT Services Company in Performing Feasibility Analysis of Project's Opportunity*, Master's thesis, Swiss German University, 2016. DOI: [10.5281/zenodo.24709666](https://doi.org/10.5281/zenodo.24709666)
+- *Ten Years Later: What My 2015 ERP Customization Framework Got Right* — [LinkedIn article](https://www.linkedin.com/pulse/ten-years-later-what-my-2015-erp-customization-got-right-kurniawan-gcknc/)
+
+## Certifications
+
+Executive Data Science (Johns Hopkins), Digital Transformation and Digital Product Management (University of Virginia), Strategic Business Leadership (University of Glasgow), Generative AI governance and leadership (University of Michigan, Vanderbilt University), Digital Transformation with Google Cloud. Details and credential IDs on [LinkedIn](https://www.linkedin.com/in/guruhfirmankurniawan/).
+
+## Links
+
+- LinkedIn: [linkedin.com/in/guruhfirmankurniawan](https://www.linkedin.com/in/guruhfirmankurniawan/)
+- Email: ghoers@gmail.com
