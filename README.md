@@ -19,4 +19,7 @@ Executive Data Science (Johns Hopkins), Digital Transformation and Digital Produ
 ## Links
 
 - LinkedIn: [linkedin.com/in/guruhfirmankurniawan](https://www.linkedin.com/in/guruhfirmankurniawan/)
+- Google Scholar: [scholar.google.com/citations?user=FhK6fCgAAAAJ](https://scholar.google.com/citations?user=FhK6fCgAAAAJ)
+- ORCID: [orcid.org/0009-0008-8282-2425](https://orcid.org/0009-0008-8282-2425)
+- Academia.edu: [sgu-id.academia.edu/GuruhFirmanKurniawan](https://sgu-id.academia.edu/GuruhFirmanKurniawan)
 - Email: ghoers@gmail.com
