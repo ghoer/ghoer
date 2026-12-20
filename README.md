@@ -2,6 +2,7 @@
 
 **Enterprise Technology | ERP Architecture | Finance-to-Systems**
 
+
 Technology and finance operations leader with 25 years across the Telkom Group (1999–2024), including three Vice President appointments in treasury, management accounting, and corporate information systems. Every role since 2017 has reported directly to the Finance Director. Now Senior Executive Business Advisor, architecting a 26-module enterprise ERP platform (plus Wallet Management) on a unified workflow and approval engine.
 
 Core ground: finance-to-systems translation, IT governance and SOX-aligned controls, multi-entity ERP operations, budgeting as a control system, and data/reporting architecture (PostgreSQL, SAP integration, Tableau).
@@ -23,3 +24,4 @@ Executive Data Science (Johns Hopkins), Digital Transformation and Digital Produ
 - ORCID: [orcid.org/0009-0008-8282-2425](https://orcid.org/0009-0008-8282-2425)
 - Academia.edu: [sgu-id.academia.edu/GuruhFirmanKurniawan](https://sgu-id.academia.edu/GuruhFirmanKurniawan)
 - Email: ghoers@gmail.com
+- Website: [guruhfirmankurniawan.com](https://guruhfirmankurniawan.com/)
