@@ -25,3 +25,9 @@ Executive Data Science (Johns Hopkins), Digital Transformation and Digital Produ
 - Academia.edu: [sgu-id.academia.edu/GuruhFirmanKurniawan](https://sgu-id.academia.edu/GuruhFirmanKurniawan)
 - Email: ghoers@gmail.com
 - Website: [guruhfirmankurniawan.com](https://guruhfirmankurniawan.com/)
+
+## Writing
+
+- [Seven Companies, One Morning: What a Big-Bang Go-Live Actually Teaches You](https://guruhfirmankurniawan.com/articles/seven-companies-one-morning)
+- [Budget as Controller: Designing ERP Controls That Can Say No](https://guruhfirmankurniawan.com/articles/budget-as-controller)
+- [Ten Years Later: What My 2015 ERP Customization Framework Got Right](https://guruhfirmankurniawan.com/articles/ten-years-later)
