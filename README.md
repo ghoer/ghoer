@@ -31,3 +31,14 @@ Executive Data Science (Johns Hopkins), Digital Transformation and Digital Produ
 - [Seven Companies, One Morning: What a Big-Bang Go-Live Actually Teaches You](https://guruhfirmankurniawan.com/articles/seven-companies-one-morning)
 - [Budget as Controller: Designing ERP Controls That Can Say No](https://guruhfirmankurniawan.com/articles/budget-as-controller)
 - [Ten Years Later: What My 2015 ERP Customization Framework Got Right](https://guruhfirmankurniawan.com/articles/ten-years-later)
+
+
+## Also published by Guruh Firman Kurniawan
+
+- DEV Community: [dev.to/guruhfirmankurniawan](https://dev.to/guruhfirmankurniawan)
+- ORCID: [orcid.org/0009-0008-8282-2425](https://orcid.org/0009-0008-8282-2425)
+- SlideShare: [slideshare.net/ghoers](https://www.slideshare.net/ghoers)
+- Facebook Page: [facebook.com/guruhfirmankurniawan.advisory](https://www.facebook.com/guruhfirmankurniawan.advisory)
+- Medium: [medium.com/@guruhfirmankurniawan](https://medium.com/@guruhfirmankurniawan)
+- Substack: [substack.com/@guruhfirmankurniawan](https://substack.com/@guruhfirmankurniawan)
+- Hashnode blog: [guruhfirmankurniawan.hashnode.dev](https://guruhfirmankurniawan.hashnode.dev/)
