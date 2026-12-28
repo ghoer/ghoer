@@ -43,3 +43,5 @@ Executive Data Science (Johns Hopkins), Digital Transformation and Digital Produ
 - Substack: [substack.com/@guruhfirmankurniawan](https://substack.com/@guruhfirmankurniawan)
 - Hashnode blog: [guruhfirmankurniawan.hashnode.dev](https://guruhfirmankurniawan.hashnode.dev/)
 - *Written in 2015. COBIT 2019 agreed.* — [LinkedIn article](https://www.linkedin.com/pulse/written-2015-cobit-2019-agreed-guruh-firman-kurniawan-xrtxc/) · [guruhfirmankurniawan.com](https://guruhfirmankurniawan.com/articles/cobit-2019-agreed)
+
+- *AI Governance: When the Assistant Interrupts First* (2026) — [LinkedIn article](https://www.linkedin.com/pulse/ai-governance-when-assistant-interrupts-first-guruh-firman-kurniawan-qelrc/) · [guruhfirmankurniawan.com](https://guruhfirmankurniawan.com/articles/ai-governance-assistant-interrupts-first)
